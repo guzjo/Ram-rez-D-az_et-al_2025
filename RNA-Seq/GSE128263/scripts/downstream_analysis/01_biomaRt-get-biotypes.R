@@ -60,6 +60,6 @@ GSE128263_hg38_biotypes <- left_join(GSE128263_hg38_counts,
 
 # export table
 write.csv(x = GSE128263_hg38_biotypes, 
-          file = glue("../../../../results/GSE128263_nf-rnaseq_star-salmon_hg38_results/gene-counts-processing_biotypes/GSE128263_hg38_gene-counts-biotypes_{date}.csv"),
+          file = glue("path_to/results/GSE128263_nf-rnaseq_star-salmon_hg38_results/gene-counts-processing_biotypes/GSE128263_hg38_gene-counts-biotypes_{date}.csv"),
           quote = F,
           row.names = F)
